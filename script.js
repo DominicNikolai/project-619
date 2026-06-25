@@ -142,8 +142,7 @@ class Constraint {
 class Cloth {
   constructor() {
     this.points = [];
-    const startX =
-      canvas.width / 2 - (config.clothWidth * config.spacing) / 2;
+    const startX = canvas.width / 2 - (config.clothWidth * config.spacing) / 2;
 
     for (let y = 0; y <= config.clothHeight; y++) {
       for (let x = 0; x <= config.clothWidth; x++) {
