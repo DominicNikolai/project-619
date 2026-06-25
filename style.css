@@ -4,9 +4,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
- 
 }
-
 
 html {
   scroll-behavior: smooth;
@@ -25,33 +23,7 @@ body {
   font-family: Helvetica;
 }
 
-h1,
-p {
-  margin: 0px auto;
-  text-align: center;
-  padding-top: 5px;
-}
 
-h1 {
-  color: #7a94b1;
-  padding-top: 30px;
-  font-weight: 400;
-  font-size: 30px;
-  text-shadow: 0 0 5px #000;
-}
-
-a {
-  text-decoration: none;
-  color: #29b191;
-}
-
-p {
-  color: #fff;
-}
-
-p span {
-  color: #48a7e9;
-}
 
 * {
   margin: 0;
