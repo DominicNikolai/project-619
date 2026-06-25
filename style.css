@@ -23,19 +23,12 @@ body {
   font-family: Helvetica;
 }
 
-
-
 * {
   margin: 0;
   overflow: hidden;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  -o-user-select: none;
   user-select: none;
 }
 
 #cloth {
   display: block;
-  margin: 20px auto 0;
 }
