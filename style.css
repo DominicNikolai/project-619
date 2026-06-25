@@ -1,0 +1,73 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue';
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  background: #1b242e;
+  overflow: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  place-content: center;
+  font-family: Helvetica;
+}
+
+h1,
+p {
+  margin: 0px auto;
+  text-align: center;
+  padding-top: 5px;
+}
+
+h1 {
+  color: #7a94b1;
+  padding-top: 30px;
+  font-weight: 400;
+  font-size: 30px;
+  text-shadow: 0 0 5px #000;
+}
+
+a {
+  text-decoration: none;
+  color: #29b191;
+}
+
+p {
+  color: #fff;
+}
+
+p span {
+  color: #48a7e9;
+}
+
+* {
+  margin: 0;
+  overflow: hidden;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -o-user-select: none;
+  user-select: none;
+}
+
+#cloth {
+  display: block;
+  margin: 20px auto 0;
+}
